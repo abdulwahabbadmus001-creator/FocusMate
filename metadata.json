@@ -1,0 +1,6 @@
+{
+  "name": "FocusMate",
+  "description": "A fully functional, customizable focus timer featuring 6 activities, phase tracking, progress statistics, and local persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
